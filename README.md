@@ -20,6 +20,7 @@ RELIABILITY-WITNESS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/reliability-witness)](https://api.reuse.software/info/github.com/anulum/reliability-witness)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17625/badge)](https://www.bestpractices.dev/projects/17625)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985422.svg)](https://doi.org/10.5281/zenodo.24985422)
 
 Reliability Witness is being built for source-bound laboratory observation of stochastic-computing and spiking designs: committed device exposure, observed event classes, voter interventions, recorded conditions and explicitly qualified rate bounds. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed reliability-analysis package, soak runner, public reliability-analysis command or qualified reliability report.
 
@@ -45,7 +46,7 @@ Use the exact environment in [Contributing](CONTRIBUTING.md). Named commands are
 
 A report will retain prior complete workload, devices, observer and clock, committed exposure, gaps, event classification, stopping and inference assumptions, numerical uncertainty, conditions and any declared budget. Zero observed events can support a qualified upper bound under admitted assumptions; they never establish a zero underlying rate.
 
-Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released domain package, actual soak, numerical guarantee, physical result, DOI or hosted service is claimed.
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released domain package, actual soak, numerical guarantee, physical result or hosted service is claimed.
 
 ## Licence
 
